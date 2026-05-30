@@ -1,0 +1,25 @@
+{
+  "name": "goit-advancedjs-hw-09",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "web-dev-server --node-resolve --open --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kopalych1/goit-advancedjs-hw-09.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kopalych1/goit-advancedjs-hw-09/issues"
+  },
+  "homepage": "https://github.com/kopalych1/goit-advancedjs-hw-09#readme",
+  "devDependencies": {
+    "@web/dev-server": "^0.4.6"
+  }
+}
